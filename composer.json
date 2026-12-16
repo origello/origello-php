@@ -1,0 +1,25 @@
+{
+    "name": "origello/origello",
+    "description": "Origello's server SDK for PHP: send events, identify people and report payments from a server.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://origello.com",
+    "keywords": [
+        "analytics",
+        "events",
+        "origello"
+    ],
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Origello\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
